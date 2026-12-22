@@ -32,11 +32,7 @@ export function usePlanState() {
   const activities = useMemo(() => decodeActivities(search.plan), [search.plan])
 
   const commit = useCallback(
-    (next: {
-      goalTime?: string
-      mode?: AppMode
-      activities?: Activity[]
-    }) => {
+    (next: { goalTime?: string; mode?: AppMode; activities?: Activity[] }) => {
       const params = buildPlanSearch({
         goalTime: next.goalTime ?? goalTime,
         mode: next.mode ?? mode,

@@ -1,8 +1,8 @@
 import { useEffect, useRef } from 'react'
 
 import { useCurrentMinute } from '../../hooks/useCurrentMinute'
-import { de } from '../../i18n/de'
 import { usePlanState } from '../../hooks/usePlanState'
+import { de } from '../../i18n/de'
 import { ClockPanel } from '../clock/ClockPanel'
 
 export function ClockModeView() {
@@ -42,13 +42,7 @@ export function ClockModeView() {
         aria-label={de.closeClockMode}
         className="absolute top-4 right-4 z-10 flex h-12 w-12 items-center justify-center rounded-full bg-white/90 text-slate-600 shadow-md hover:bg-white active:scale-95"
       >
-        <svg
-          viewBox="0 0 24 24"
-          width="24"
-          height="24"
-          aria-hidden="true"
-          className="shrink-0"
-        >
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" className="shrink-0">
           <path
             d="M6 6l12 12M18 6L6 18"
             fill="none"

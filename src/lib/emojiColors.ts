@@ -34,10 +34,7 @@ export function softenForBackground(hex: string) {
   return rgbToHex(mix(r), mix(g), mix(b))
 }
 
-export function pickDominantColorsFromImageData(
-  data: Uint8ClampedArray,
-  maxColors = 3,
-): string[] {
+export function pickDominantColorsFromImageData(data: Uint8ClampedArray, maxColors = 3): string[] {
   const buckets = new Map<string, number>()
 
   for (let index = 0; index < data.length; index += 4) {

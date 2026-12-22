@@ -94,8 +94,8 @@ export function HourClock({
         viewBox={`${-pad} ${-pad} ${size + pad * 2} ${size + pad * 2}`}
         className={
           fluid
-            ? 'aspect-square w-full max-w-full drop-shadow-md overflow-visible'
-            : 'drop-shadow-md overflow-visible'
+            ? 'aspect-square w-full max-w-full overflow-visible drop-shadow-md'
+            : 'overflow-visible drop-shadow-md'
         }
       >
         <circle cx={cx} cy={cy} r={radius} fill="white" stroke="#cbd5e1" strokeWidth="4" />

@@ -16,15 +16,7 @@ export function timeTodayInBerlin(time: string) {
   const minutes = totalMinutes % 60
   const now = getBerlinNow()
 
-  return new TZDate(
-    now.getFullYear(),
-    now.getMonth(),
-    now.getDate(),
-    hours,
-    minutes,
-    0,
-    BERLIN_TZ,
-  )
+  return new TZDate(now.getFullYear(), now.getMonth(), now.getDate(), hours, minutes, 0, BERLIN_TZ)
 }
 
 export function formatRelativeToNowInBerlin(targetTime: string) {

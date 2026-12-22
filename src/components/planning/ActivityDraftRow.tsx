@@ -1,14 +1,11 @@
 import { useState } from 'react'
 
-import {
-  createActivityDraft,
-  type ActivityDraft,
-} from '../../constants/defaultActivities'
+import { createActivityDraft, type ActivityDraft } from '../../constants/defaultActivities'
 import { DURATION_OPTIONS } from '../../constants/durations'
+import { usePlanState } from '../../hooks/usePlanState'
 import { de } from '../../i18n/de'
 import { durationToBarWidth } from '../../lib/activityBar'
 import { extractEmojiColors } from '../../lib/emojiColors'
-import { usePlanState } from '../../hooks/usePlanState'
 import { ColorPicker } from '../pickers/ColorPicker'
 import { EmojiPicker } from '../pickers/EmojiPicker'
 import { WedgePreview } from './WedgePreview'

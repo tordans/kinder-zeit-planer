@@ -1,15 +1,18 @@
 import { useEffect, useState } from 'react'
 
-import { StepBadge } from '../ui/StepBadge'
-import { de } from '../../i18n/de'
 import { usePlanState } from '../../hooks/usePlanState'
+import { de } from '../../i18n/de'
 import { isValidGoalTime, snapGoalTimeToFiveMinutes } from '../../lib/time'
+import { StepBadge } from '../ui/StepBadge'
 
 const ARROW_TRAIL_COUNT = 40
 
 function GoalArrowTrail() {
   return (
-    <div className="hidden min-w-0 flex-1 items-center overflow-hidden px-1 sm:flex" aria-hidden="true">
+    <div
+      className="hidden min-w-0 flex-1 items-center overflow-hidden px-1 sm:flex"
+      aria-hidden="true"
+    >
       <div className="flex w-full items-center justify-between text-lg text-slate-300">
         {Array.from({ length: ARROW_TRAIL_COUNT }, (_, index) => (
           <span key={index} className="leading-none select-none">

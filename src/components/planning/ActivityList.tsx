@@ -14,9 +14,9 @@ import {
   sortableKeyboardCoordinates,
 } from '@dnd-kit/sortable'
 
-import { StepBadge } from '../ui/StepBadge'
-import { de } from '../../i18n/de'
 import { usePlanState } from '../../hooks/usePlanState'
+import { de } from '../../i18n/de'
+import { StepBadge } from '../ui/StepBadge'
 import { ActivityDraftRow } from './ActivityDraftRow'
 import { ActivityRow } from './ActivityRow'
 

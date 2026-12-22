@@ -23,23 +23,9 @@ export function WedgePreview({ color, durationMinutes }: WedgePreviewProps) {
       aria-hidden="true"
       className="shrink-0 drop-shadow-sm"
     >
-      <circle
-        cx={CX}
-        cy={CY}
-        r={RING_RADIUS}
-        fill="#ffffff"
-        stroke="#cbd5e1"
-        strokeWidth="1.5"
-      />
+      <circle cx={CX} cy={CY} r={RING_RADIUS} fill="#ffffff" stroke="#cbd5e1" strokeWidth="1.5" />
       {isFullHour ? (
-        <circle
-          cx={CX}
-          cy={CY}
-          r={WEDGE_RADIUS}
-          fill={color}
-          stroke="white"
-          strokeWidth="1.2"
-        />
+        <circle cx={CX} cy={CY} r={WEDGE_RADIUS} fill={color} stroke="white" strokeWidth="1.2" />
       ) : (
         <path d={path} fill={color} stroke="white" strokeWidth="1.2" />
       )}

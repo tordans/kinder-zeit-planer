@@ -1,6 +1,6 @@
+import { usePlanState } from '../../hooks/usePlanState'
 import { buildHourClocks, computeRoutineStart } from '../../lib/hourLayout'
 import { getMinuteOnHour } from '../../lib/time'
-import { usePlanState } from '../../hooks/usePlanState'
 import { HourClock } from './HourClock'
 
 type ClockPanelLayout = 'stack' | 'columns' | 'fluid'
@@ -30,8 +30,7 @@ export function ClockPanel({
   const { goalTime, activities } = usePlanState()
   const clocks = buildHourClocks(goalTime, activities)
   const routineStart = computeRoutineStart(goalTime, activities)
-  const orderedClocks =
-    layout === 'columns' || layout === 'fluid' ? [...clocks].reverse() : clocks
+  const orderedClocks = layout === 'columns' || layout === 'fluid' ? [...clocks].reverse() : clocks
   const clockSize = getClockSize(clocks.length, layout)
 
   if (clocks.length === 0) {

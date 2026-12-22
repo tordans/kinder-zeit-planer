@@ -1,8 +1,8 @@
 import { useCurrentMinute } from '../../hooks/useCurrentMinute'
+import { usePlanState } from '../../hooks/usePlanState'
 import { de } from '../../i18n/de'
 import { computeRoutineStart, getTotalDuration } from '../../lib/hourLayout'
 import { formatRelativeToNowInBerlin } from '../../lib/relativeTime'
-import { usePlanState } from '../../hooks/usePlanState'
 
 type RoutineStartSummaryProps = {
   className?: string
@@ -20,8 +20,7 @@ export function RoutineStartSummary({ className }: RoutineStartSummaryProps) {
 
   return (
     <p className={`text-base text-slate-600${className ? ` ${className}` : ''}`}>
-      {de.routineStart}:{' '}
-      <span className="font-semibold text-emerald-700">{routineStart} Uhr</span>
+      {de.routineStart}: <span className="font-semibold text-emerald-700">{routineStart} Uhr</span>
       <span className="mx-2 text-slate-400">·</span>
       {de.routineStartRelative(relativeStart)}
     </p>
